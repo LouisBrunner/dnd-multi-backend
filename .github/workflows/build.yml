@@ -31,7 +31,7 @@ jobs:
     uses: LouisBrunner/.github/.github/workflows/build-bun-pages.yml@main
     with:
       run: |
-        bun i
+        bun ci
         bun run build:examples
         cp -r dist/. .
         rm -rf dist
